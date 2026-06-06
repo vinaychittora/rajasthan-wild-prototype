@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rajasthan Wild | Forest Department Digital Platform</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar" aria-label="Presentation navigation">
+      <a class="brand-mark" href="#top" aria-label="Rajasthan Wild home">
+        <span class="brand-leaf" aria-hidden="true"></span>
+        <span>Rajasthan Wild</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#strategy">Overview</a>
+        <a href="#wireframes">App</a>
+        <a href="#console">Admin Console</a>
+        <a href="#rollout">Rollout</a>
+        <a href="#security">Security</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Official wildlife digital platform for Rajasthan</p>
+          <h1>Rajasthan Wild</h1>
+          <p class="hero-text">
+            A unified mobile app and administration console for Rajasthan Forest Department to publish verified park
+            information, field updates, interpretation guides, booking access, research resources, and secure statewide
+            content governance.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#wireframes">
+              <i data-lucide="smartphone" aria-hidden="true"></i>
+              Mobile App
+            </a>
+            <a class="secondary-action" href="#console">
+              <i data-lucide="monitor-cog" aria-hidden="true"></i>
+              Admin Console
+            </a>
+          </div>
+        </div>
+        <div class="hero-metrics" aria-label="Concept highlights">
+          <div>
+            <strong>1</strong>
+            <span>official state platform</span>
+          </div>
+          <div>
+            <strong>34+</strong>
+            <span>protected areas supported</span>
+          </div>
+          <div>
+            <strong>CMS</strong>
+            <span>central publishing and approvals</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-band" id="strategy">
+        <div class="section-heading">
+          <p class="eyebrow">Platform overview</p>
+          <h2>Unified digital access for Rajasthan’s protected areas.</h2>
+        </div>
+        <div class="strategy-grid">
+          <article class="strategy-panel">
+            <i data-lucide="smartphone" aria-hidden="true"></i>
+            <h3>Citizen Mobile App</h3>
+            <p>
+              Visitors can select parks, access official information, download offline guides, receive advisories, and
+              connect to approved safari and ticketing services.
+            </p>
+          </article>
+          <article class="strategy-panel">
+            <i data-lucide="layers-3" aria-hidden="true"></i>
+            <h3>Protected Area Modules</h3>
+            <p>
+              Each park or sanctuary has a managed content pack covering landscape, habitat, biodiversity, visitor
+              facilities, routes, seasonal notes, and gallery assets.
+            </p>
+          </article>
+          <article class="strategy-panel">
+            <i data-lucide="microscope" aria-hidden="true"></i>
+            <h3>Education And Research</h3>
+            <p>
+              Students, naturalists, ecologists, and researchers can access curated species profiles, habitat notes,
+              checklists, references, and approved data request workflows.
+            </p>
+          </article>
+          <article class="strategy-panel">
+            <i data-lucide="shield-check" aria-hidden="true"></i>
+            <h3>Central Administration</h3>
+            <p>
+              State and park officials manage publishing, moderation, alerts, role permissions, audit logs, media
+              approvals, newsletters, and analytics from one secure console.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section park-band" aria-label="Representative park modules">
+        <div class="section-heading compact-heading">
+          <p class="eyebrow">Park module examples</p>
+          <h2>Consistent official experience across each protected area.</h2>
+        </div>
+        <div class="park-strip">
+          <article class="park-tile ranthambore">
+            <span>Ranthambore</span>
+            <strong>Tiger reserve and safari engine</strong>
+          </article>
+          <article class="park-tile keoladeo">
+            <span>Keoladeo</span>
+            <strong>Wetland birds and audio trails</strong>
+          </article>
+          <article class="park-tile desert">
+            <span>Desert National Park</span>
+            <strong>Thar ecology and Great Indian Bustard</strong>
+          </article>
+          <article class="park-tile sariska">
+            <span>Sariska</span>
+            <strong>Relocation story and visitor advisories</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section wireframe-band" id="wireframes">
+        <div class="section-heading">
+          <p class="eyebrow">Citizen mobile app prototype</p>
+          <h2>Designed for visitors, students, guides, naturalists, and researchers.</h2>
+        </div>
+
+        <div class="wireframe-layout">
+          <aside class="screen-picker" aria-label="Choose screen">
+            <button class="screen-button active" data-screen="discover">
+              <i data-lucide="compass" aria-hidden="true"></i>
+              <span>Park Selection</span>
+            </button>
+            <button class="screen-button" data-screen="park">
+              <i data-lucide="trees" aria-hidden="true"></i>
+              <span>Park Dashboard</span>
+            </button>
+            <button class="screen-button" data-screen="booking">
+              <i data-lucide="ticket-check" aria-hidden="true"></i>
+              <span>Safari Access</span>
+            </button>
+            <button class="screen-button" data-screen="guide">
+              <i data-lucide="headphones" aria-hidden="true"></i>
+              <span>Audio Trail</span>
+            </button>
+            <button class="screen-button" data-screen="research">
+              <i data-lucide="database" aria-hidden="true"></i>
+              <span>Research Desk</span>
+            </button>
+            <button class="screen-button" data-screen="updates">
+              <i data-lucide="radio" aria-hidden="true"></i>
+              <span>Field Updates</span>
+            </button>
+          </aside>
+
+          <div class="phone-stage" aria-live="polite">
+            <div class="phone-shell">
+              <div class="phone-sensor" aria-hidden="true"></div>
+              <div class="phone-screen" id="phone-screen"></div>
+            </div>
+          </div>
+
+          <article class="screen-notes" id="screen-notes">
+            <p class="eyebrow">Park Selection</p>
+            <h3>Official park selection with downloadable data packs.</h3>
+            <p>
+              One official app can provide distinct modules for multiple protected areas while maintaining consistent
+              branding, data governance, accessibility, and update control.
+            </p>
+            <div class="note-tags">
+              <span>Citizen app</span>
+              <span>Offline first</span>
+              <span>Multilingual</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section admin-band" id="console">
+        <div class="section-heading admin-heading">
+          <p class="eyebrow">Administrative console prototype</p>
+          <h2>Centralized CMS, moderation, and super-user control.</h2>
+          <p>
+            The console is the operational backbone: it lets authorized officials manage public content, approve media,
+            control park-level access, issue advisories, and review statewide performance without requiring a new app
+            release for every update.
+          </p>
+        </div>
+
+        <div class="admin-prototype" aria-label="Administrative console preview">
+          <aside class="admin-sidebar">
+            <div class="admin-seal">RFD</div>
+            <nav aria-label="Admin modules">
+              <button class="active" data-admin-view="overview" type="button">
+                <i data-lucide="layout-dashboard" aria-hidden="true"></i> Overview
+              </button>
+              <button data-admin-view="cms" type="button">
+                <i data-lucide="newspaper" aria-hidden="true"></i> CMS
+              </button>
+              <button data-admin-view="moderation" type="button">
+                <i data-lucide="shield-alert" aria-hidden="true"></i> Moderation
+              </button>
+              <button data-admin-view="users" type="button">
+                <i data-lucide="users-round" aria-hidden="true"></i> Users
+              </button>
+              <button data-admin-view="alerts" type="button">
+                <i data-lucide="bell-ring" aria-hidden="true"></i> Alerts
+              </button>
+              <button data-admin-view="analytics" type="button">
+                <i data-lucide="bar-chart-3" aria-hidden="true"></i> Analytics
+              </button>
+            </nav>
+          </aside>
+
+          <div class="admin-main" id="admin-main">
+            <div class="admin-top">
+              <div>
+                <span class="admin-kicker">State Super User</span>
+                <h3>Rajasthan Wildlife Publishing Console</h3>
+              </div>
+              <div class="admin-profile">
+                <i data-lucide="shield-check" aria-hidden="true"></i>
+                <span>Two-step verified</span>
+              </div>
+            </div>
+
+            <div class="admin-stats">
+              <div><strong>18</strong><span>items awaiting approval</span></div>
+              <div><strong>7</strong><span>active field advisories</span></div>
+              <div><strong>34</strong><span>protected-area modules</span></div>
+              <div><strong>124k</strong><span>monthly public views</span></div>
+            </div>
+
+            <div class="admin-workgrid">
+              <article class="admin-card">
+                <div class="admin-card-title">
+                  <i data-lucide="newspaper" aria-hidden="true"></i>
+                  <h4>CMS Publishing Queue</h4>
+                </div>
+                <div class="admin-row">
+                  <span>Ranthambore cub update</span>
+                  <strong>Media review</strong>
+                </div>
+                <div class="admin-row">
+                  <span>Keoladeo winter bird guide</span>
+                  <strong>Ready</strong>
+                </div>
+                <div class="admin-row">
+                  <span>Desert NP interpretation video</span>
+                  <strong>Draft</strong>
+                </div>
+              </article>
+
+              <article class="admin-card">
+                <div class="admin-card-title">
+                  <i data-lucide="shield-alert" aria-hidden="true"></i>
+                  <h4>Moderation And Approvals</h4>
+                </div>
+                <div class="approval-flow">
+                  <span>Park Editor</span>
+                  <i data-lucide="arrow-right" aria-hidden="true"></i>
+                  <span>Media Reviewer</span>
+                  <i data-lucide="arrow-right" aria-hidden="true"></i>
+                  <span>State Admin</span>
+                </div>
+                <p>Every public update carries reviewer identity, timestamp, version history, and rollback option.</p>
+              </article>
+
+              <article class="admin-card">
+                <div class="admin-card-title">
+                  <i data-lucide="users-round" aria-hidden="true"></i>
+                  <h4>Super-User Control</h4>
+                </div>
+                <div class="role-grid">
+                  <span>State Admin</span>
+                  <span>Park Director</span>
+                  <span>Range Editor</span>
+                  <span>Media Reviewer</span>
+                  <span>Research Partner</span>
+                  <span>Read-only Auditor</span>
+                </div>
+              </article>
+
+              <article class="admin-card">
+                <div class="admin-card-title">
+                  <i data-lucide="bell-ring" aria-hidden="true"></i>
+                  <h4>Advisories And Alerts</h4>
+                </div>
+                <div class="alert-preview">
+                  <strong>Route closure: Sariska Gate 2</strong>
+                  <span>Send to Sariska followers, website banner, and app notification</span>
+                </div>
+                <button class="admin-action">Review Alert</button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section package-band" id="rollout">
+        <div class="section-heading">
+          <p class="eyebrow">Implementation roadmap</p>
+          <h2>Phased rollout with measurable public and departmental value.</h2>
+        </div>
+        <div class="package-grid">
+          <article class="package-panel">
+            <span class="package-number">01</span>
+            <h3>Flagship Pilot</h3>
+            <p>Launch Ranthambore and Keoladeo with park packs, official updates, booking handoff, audio guides, and the admin console.</p>
+          </article>
+          <article class="package-panel">
+            <span class="package-number">02</span>
+            <h3>Protected Area Rollout</h3>
+            <p>Add Sariska, Desert National Park, Mukundara, Ramgarh Vishdhari, Dholpur-Karauli, and priority sanctuaries.</p>
+          </article>
+          <article class="package-panel">
+            <span class="package-number">03</span>
+            <h3>Content Operations</h3>
+            <p>Operationalize newsletters, event pages, photographer galleries, field videos, emergency alerts, and media approval workflows.</p>
+          </article>
+          <article class="package-panel">
+            <span class="package-number">04</span>
+            <h3>Research And Education Suite</h3>
+            <p>Species database, habitat layers, field protocols, data request workflow, and institutional access controls.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section security-band" id="security">
+        <div class="section-heading">
+          <p class="eyebrow">Trust layer</p>
+          <h2>Secure governance for public communication and sensitive conservation data.</h2>
+        </div>
+        <div class="security-grid">
+          <div class="security-row">
+            <i data-lucide="shield-check" aria-hidden="true"></i>
+            <span>Role-based publishing for state admins, park teams, media reviewers, and researchers.</span>
+          </div>
+          <div class="security-row">
+            <i data-lucide="map-pin-off" aria-hidden="true"></i>
+            <span>Conservation-safe sightings with coarse location precision, delay controls, and sensitive species rules.</span>
+          </div>
+          <div class="security-row">
+            <i data-lucide="file-lock-2" aria-hidden="true"></i>
+            <span>Signed offline packs, version history, audit logs, and emergency content revocation.</span>
+          </div>
+          <div class="security-row">
+            <i data-lucide="id-card" aria-hidden="true"></i>
+            <span>Booking should hand off to official portals unless the department formally approves deeper integration.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Concept presentation prototype for Rajasthan Forest Department wildlife digital services.</span>
+      <a href="./README.md">Read the brief</a>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
